@@ -1,0 +1,13 @@
+streamlit
+pandas
+matplotlib
+seaborn
+networkx
+scikit-learn
+textblob
+beautifulsoup4
+requests
+tensorflow
+torch
+statsmodels
+
